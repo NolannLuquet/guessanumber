@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Devine le Nombre 🔢</title>
+  <link rel="stylesheet" href="guess-a-number.css" />
+</head>
+<body>
+  <div class="guess-container">
+    <h1>Devine le nombre</h1>
+    <div id="display" class="display">_</div>
+
+    <div id="keyboard" class="keyboard">
+      <!-- Chiffres de 1 à 9 -->
+      <button onclick="handle_input('1')">1</button><button onclick="handle_input('2')">2</button><button onclick="handle_input('3')">3</button>
+      <button onclick="handle_input('4')">4</button><button onclick="handle_input('5')">5</button><button onclick="handle_input('6')">6</button>
+      <button onclick="handle_input('7')">7</button><button onclick="handle_input('8')">8</button><button onclick="handle_input('9')">9</button>
+      <!-- Zéro, Clear, OK -->
+      <button onclick="handle_input('C')">C</button><button onclick="handle_input('0')">0</button><button onclick="handle_input('OK')">OK</button>
+    </div>
+
+    <div id="feedback" class="feedback"></div>
+    <p id="attempts"></p>
+    <ul id="history" class="history"></ul>
+    <button id="retry" hidden>Rejouer</button>
+
+  </div>
+
+  <script src="GuessANumber.js"></script>
+</body>
+</html>
